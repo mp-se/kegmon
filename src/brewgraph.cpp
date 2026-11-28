@@ -59,6 +59,8 @@ void BrewGraph::sendPourInformation(UnitIndex idx, float pourVol,
   if (!isnan(kegVol)) doc["volume"] = kegVol;
   const float maxVolume = myConfig.getKegVolume(idx);
   if (!isnan(maxVolume)) doc["maxVolume"] = maxVolume;
+  const float glassSize = myConfig.getGlassVolume(idx);
+  if (!isnan(glassSize)) doc["glassSize"] = glassSize;
   if (!isnan(temperature)) doc["temperature"] = temperature;
   char eventId[48];
   const time_t now = time(nullptr);

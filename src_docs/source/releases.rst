@@ -3,6 +3,11 @@
 Releases 
 ########
 
+v1.3.1
+======
+
+* Added glass size (``glassSize``, in liters) to the BrewGraph pour payload.
+
 v1.3.0
 ======
 
